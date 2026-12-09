@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="es_tema_claro">true</bool>
+
+    <style name="Theme.RevistasUTEQ" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/uteq_primary</item>
+        <item name="colorSecondary">@color/uteq_accent_gold</item>
+        <item name="android:statusBarColor">@color/uteq_bg_main</item>
+        <item name="android:windowLightStatusBar">@bool/es_tema_claro</item>
+        <item name="android:navigationBarColor">@color/uteq_bg_main</item>
+    </style>
+</resources>

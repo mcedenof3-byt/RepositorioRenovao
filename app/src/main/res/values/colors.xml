@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Identidad UTEQ Renovada (Modo Claro) -->
+    <color name="uteq_primary">#0F5C38</color>
+    <color name="uteq_primary_dark">#093D25</color>
+    <color name="uteq_primary_light">#E3F3EB</color>
+    <color name="uteq_accent_gold">#D49B1A</color>
+    <color name="uteq_accent_yellow">#F6C343</color>
+
+    <!-- Fondos y Tarjetas (Modo Claro) -->
+    <color name="uteq_bg_main">#F3F7F5</color>
+    <color name="uteq_card_bg">#FFFFFF</color>
+    <color name="uteq_card_stroke">#D4E4DC</color>
+    <color name="uteq_pill_bg">#E6F4EC</color>
+    <color name="uteq_pill_stroke">#B8D8C6</color>
+
+    <!-- Tipografía (Modo Claro) -->
+    <color name="uteq_text_title">#0E1F17</color>
+    <color name="uteq_text_subtitle">#0F5C38</color>
+    <color name="uteq_text_body">#33473D</color>
+    <color name="uteq_text_muted">#5C7367</color>
+</resources>
